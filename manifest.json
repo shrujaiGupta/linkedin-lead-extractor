@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Lead Extractor",
+  "version": "1.0",
+  "description": "Extract LinkedIn People Search results into CSV. Apply your filters on LinkedIn, click Start — the extension navigates your tab and extracts name, role, company, about, education and skills for every profile.",
+  "permissions": ["tabs", "scripting", "storage", "downloads", "windows"],
+  "host_permissions": ["https://www.linkedin.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
